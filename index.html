@@ -1,9 +1,10 @@
+<!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JORGEB MENDOZA | Bilingual Actor</title>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
     <style>
         body { background-color: #000; color: #fff; text-align: center; font-family: sans-serif; margin: 0; padding: 0; }
         .container { max-width: 600px; margin: 0 auto; padding: 20px; }
@@ -19,6 +20,16 @@
         .menu-nav .link-text:hover { color: #fff; }
         .menu-nav .separador { color: #444; font-size: 1.2rem; font-weight: 300; margin: 0 5px; }
         #biografia-text { display: none; color: #ccc; font-size: 0.9rem; line-height: 1.6; text-align: justify; margin-top: 15px; padding: 0 10px; }
+
+        /* Sección Motion Portraits (16:9) */
+        .portraits-section { margin: 35px auto 20px auto; }
+        .portraits-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+        .portrait-card { position: relative; aspect-ratio: 16 / 9; border: 1px solid #333; overflow: hidden; background: #000; display: block; transition: border-color 0.3s ease; }
+        .portrait-card:hover { border-color: #888; }
+        .portrait-card video { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
+        @media (max-width: 520px) {
+            .portraits-grid { grid-template-columns: 1fr; gap: 14px; }
+        }
     </style>
 </head>
 <body>
@@ -30,7 +41,7 @@
 
         <p class="reel-label">ACTING REEL &amp; SLATE (ES / EN)</p>
         <div class="vimeo-wrapper">
-         <iframe src="https://player.vimeo.com/video/1222809627"frameborder="0"allow="autoplay;fullscreen;picture-in-picture"allowfullscreen></iframe>  
+            <iframe src="https://player.vimeo.com/video/1222809627" frameborder="0" allow="autoplay;fullscreen;picture-in-picture" allowfullscreen></iframe>
         </div>
 
         <nav class="menu-nav">
@@ -38,49 +49,71 @@
             <span class="separador">|</span>
             <a href="#" class="link-text" onclick="lightbox.open(); return false;">GALERIA</a>
             <span class="separador">|</span>
-           <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mendozavoiceover@gmail.com&su=Acting%20Inquiry%20-%20Jorge%20Mendoza" target="_blank" rel="noopener noreferrer" class="link-text">CONTACTO</a>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mendozavoiceover@gmail.com&su=Acting%20Inquiry%20-%20Jorge%20Mendoza" target="_blank" rel="noopener noreferrer" class="link-text">CONTACTO</a>
         </nav>
 
         <div id="biografia-text">
             <p>Soy un actor colombo-canadiense bilingüe (español e inglés) con residencia entre Bogotá, Toronto y Nueva York, lo que me permite disponibilidad y flexibilidad para participar en proyectos audiovisuales tanto en Latinoamérica como en Norteamérica.</p>
-<p>Mi experiencia en cine comenzó en Toronto, donde he participado en numerosos cortometrajes vinculados a proyectos de la Toronto Film School, consolidando en los últimos tres años un crecimiento constante frente a cámara y una formación práctica en rodajes independientes y académicos.</p>
-<p>Cuento con experiencia reciente en set, adaptación a distintos estilos de dirección y enfoque profesional orientado al trabajo colaborativo y la ejecución eficiente en producción.</p>
+            <p>Mi experiencia en cine comenzó en Toronto, donde he participado en numerosos cortometrajes vinculados a proyectos de la Toronto Film School, consolidando en los últimos tres años un crecimiento constante frente a cámara y una formación práctica en rodajes independientes y académicos.</p>
+            <p>Cuento con experiencia reciente en set, adaptación a distintos estilos de dirección y enfoque profesional orientado al trabajo colaborativo y la ejecución eficiente en producción.</p>
         </div>
 
-     <img src="headshot-2026-3.webp" alt="Jorge Mendoza" class="hero-img">
+        <img src="headshot-2026-3.webp" alt="Jorge Mendoza" class="hero-img">
 
-       <div style="display:none;">
-      <a href="Photos/Album1/FOTO_1_1.webp" class="glightbox"></a>
-      <a href="Photos/Album1/FOTO_1_2.webp" class="glightbox"></a>
-      <a href="Photos/Album1/FOTO_1_3.webp" class="glightbox"></a>
-      <a href="Photos/Album1/FOTO_1_4.webp" class="glightbox"></a>
+        <div class="portraits-section">
+            <p class="reel-label">MOTION PORTRAITS</p>
+            <div class="portraits-grid">
+                <a href="Videos/Motion-Portrait-1.mp4" class="portrait-card glightbox-video" data-gallery="portraits">
+                    <video src="Videos/Motion-Portrait-1.mp4" autoplay loop muted playsinline></video>
+                </a>
+                <a href="Videos/motion-portrait-2.mp4" class="portrait-card glightbox-video" data-gallery="portraits">
+                    <video src="Videos/motion-portrait-2.mp4" autoplay loop muted playsinline></video>
+                </a>
+                <a href="Videos/motion-portrait-3.mp4" class="portrait-card glightbox-video" data-gallery="portraits">
+                    <video src="Videos/motion-portrait-3.mp4" autoplay loop muted playsinline></video>
+                </a>
+            </div>
+        </div>
 
-      <a href="Photos/Album1/FOTO_1_6.webp" class="glightbox"></a>
-      <a href="Photos/Album1/FOTO_1_7.webp" class="glightbox"></a>
-      <a href="Photos/Album1/FOTO_1_8.webp" class="glightbox"></a>
-      <a href="Photos/Album1/FOTO_1_9.webp" class="glightbox"></a>
-      <a href="Photos/Album1/FOTO_1_10.webp" class="glightbox"></a>
-      <a href="Photos/Album1/FOTO_1_11.webp" class="glightbox"></a>
-      <a href="Photos/Album1/FOTO_1_12.webp" class="glightbox"></a>
-      <a href="Photos/Album1/FOTO_1_13.webp" class="glightbox"></a>
-      <a href="Photos/Album1/FOTO_1_14.webp" class="glightbox"></a>
-      <a href="Photos/Album1/FOTO_1_15.webp" class="glightbox"></a>
-      <a href="Photos/Album1/FOTO_1_16.webp" class="glightbox"></a>
-      <a href="Photos/Album1/FOTO_1_17.webp" class="glightbox"></a>
-      <a href="Photos/Album1/FOTO_1_18.webp" class="glightbox"></a>
-      <a href="Photos/Album1/FOTO_1_20.webp" class="glightbox"></a>
-      <a href="Photos/Album1/FOTO_1_21.webp" class="glightbox"></a>
-      <a href="Photos/Album1/FOTO_1_23.webp" class="glightbox"></a>
-      <a href="Photos/Album1/FOTO_1_25.webp" class="glightbox"></a>
-      <a href="Photos/Album1/FOTO_1_28 (3).webp" class="glightbox"></a>
+        <div style="display:none;">
+            <a href="Photos/Album1/FOTO_1_1.webp" class="glightbox"></a>
+            <a href="Photos/Album1/FOTO_1_2.webp" class="glightbox"></a>
+            <a href="Photos/Album1/FOTO_1_3.webp" class="glightbox"></a>
+            <a href="Photos/Album1/FOTO_1_4.webp" class="glightbox"></a>
+            <a href="Photos/Album1/FOTO_1_6.webp" class="glightbox"></a>
+            <a href="Photos/Album1/FOTO_1_7.webp" class="glightbox"></a>
+            <a href="Photos/Album1/FOTO_1_8.webp" class="glightbox"></a>
+            <a href="Photos/Album1/FOTO_1_9.webp" class="glightbox"></a>
+            <a href="Photos/Album1/FOTO_1_10.webp" class="glightbox"></a>
+            <a href="Photos/Album1/FOTO_1_11.webp" class="glightbox"></a>
+            <a href="Photos/Album1/FOTO_1_12.webp" class="glightbox"></a>
+            <a href="Photos/Album1/FOTO_1_13.webp" class="glightbox"></a>
+            <a href="Photos/Album1/FOTO_1_14.webp" class="glightbox"></a>
+            <a href="Photos/Album1/FOTO_1_15.webp" class="glightbox"></a>
+            <a href="Photos/Album1/FOTO_1_16.webp" class="glightbox"></a>
+            <a href="Photos/Album1/FOTO_1_17.webp" class="glightbox"></a>
+            <a href="Photos/Album1/FOTO_1_18.webp" class="glightbox"></a>
+            <a href="Photos/Album1/FOTO_1_20.webp" class="glightbox"></a>
+            <a href="Photos/Album1/FOTO_1_21.webp" class="glightbox"></a>
+            <a href="Photos/Album1/FOTO_1_23.webp" class="glightbox"></a>
+            <a href="Photos/Album1/FOTO_1_25.webp" class="glightbox"></a>
+            <a href="Photos/Album1/FOTO_1_28 (3).webp" class="glightbox"></a>
+        </div>
     </div>
-  <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
-  <script>
-    const lightbox = GLightbox({
-      selector: '.glightbox',
-      touchNavigation: true,
-      loop: true
-    });
-  </script>
+
+    <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
+    <script>
+        const lightbox = GLightbox({
+            selector: '.glightbox',
+            touchNavigation: true,
+            loop: true
+        });
+        const videoLightbox = GLightbox({
+            selector: '.glightbox-video',
+            touchNavigation: true,
+            loop: true,
+            autoplayVideos: true
+        });
+    </script>
 </body>
 </html>
