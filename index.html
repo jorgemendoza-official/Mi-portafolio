@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JORGEB MENDOZA | Bilingual Actor</title>
-    <link rel="stylesheet" href="https://jsdelivr.net">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
     <style>
         body { background-color: #000; color: #fff; text-align: center; font-family: sans-serif; margin: 0; padding: 0; }
         .container { max-width: 600px; margin: 0 auto; padding: 20px; }
@@ -41,7 +41,7 @@
 
         <p class="reel-label">ACTING REEL &amp; SLATE (ES / EN)</p>
         <div class="vimeo-wrapper">
-            <iframe src="https://vimeo.com" frameborder="0" allow="autoplay;fullscreen;picture-in-picture" allowfullscreen></iframe>
+            <iframe src="https://player.vimeo.com/video/1222809627" frameborder="0" allow="autoplay;fullscreen;picture-in-picture" allowfullscreen></iframe>
         </div>
 
         <nav class="menu-nav">
@@ -49,7 +49,7 @@
             <span class="separador">|</span>
             <a href="#" class="link-text" onclick="lightbox.open(); return false;">GALERIA</a>
             <span class="separador">|</span>
-            <a href="https://google.com" target="_blank" rel="noopener noreferrer" class="link-text">CONTACTO</a>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mendozavoiceover@gmail.com&su=Acting%20Inquiry%20-%20Jorge%20Mendoza" target="_blank" rel="noopener noreferrer" class="link-text">CONTACTO</a>
         </nav>
 
         <div id="biografia-text">
@@ -64,13 +64,13 @@
             <p class="reel-label">MOTION PORTRAITS</p>
             <div class="portraits-grid">
                 <a href="Videos/Motion-Portrait-1.mp4" class="portrait-card glightbox-video" data-gallery="portraits">
-                    <video src="Videos/Motion-Portrait-1.mp4" autoplay loop muted playsinline preload="metadata"></video>
+                    <video src="Videos/Motion-Portrait-1.mp4" autoplay loop muted playsinline></video>
                 </a>
-                <a href="Videos/Motion-Portrait-2.mp4" class="portrait-card glightbox-video" data-gallery="portraits">
-                    <video src="Videos/Motion-Portrait-2.mp4" autoplay loop muted playsinline preload="metadata"></video>
+                <a href="Videos/motion-portrait-2.mp4" class="portrait-card glightbox-video" data-gallery="portraits">
+                    <video src="Videos/motion-portrait-2.mp4" autoplay loop muted playsinline></video>
                 </a>
-                <a href="Videos/Motion-Portrait-3.mp4" class="portrait-card glightbox-video" data-gallery="portraits">
-                    <video src="Videos/Motion-Portrait-3.mp4" autoplay loop muted playsinline preload="metadata"></video>
+                <a href="Videos/motion-portrait-3.mp4" class="portrait-card glightbox-video" data-gallery="portraits">
+                    <video src="Videos/motion-portrait-3.mp4" autoplay loop muted playsinline></video>
                 </a>
             </div>
         </div>
@@ -101,33 +101,18 @@
         </div>
     </div>
 
-    <script src="https://jsdelivr.net"></script>
+    <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
     <script>
         const lightbox = GLightbox({
             selector: '.glightbox',
             touchNavigation: true,
             loop: true
         });
-
-        const bgVideos = document.querySelectorAll('.portrait-card video');
-
         const videoLightbox = GLightbox({
             selector: '.glightbox-video',
             touchNavigation: true,
             loop: true,
-            autoplayVideos: true,
-            plyr: {
-                config: {
-                    loop: { active: true },
-                    autoplay: true
-                }
-            },
-            onOpen: () => {
-                bgVideos.forEach(v => v.pause());
-            },
-            onClose: () => {
-                bgVideos.forEach(v => v.play());
-            }
+            autoplayVideos: true
         });
     </script>
 </body>
